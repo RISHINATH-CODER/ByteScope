@@ -50,7 +50,3 @@ bytescope/
 ## Contributing
 
 Issues, bug reports and focused pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-MIT. See [LICENSE](LICENSE).
